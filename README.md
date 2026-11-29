@@ -4,7 +4,7 @@ A minimal Android water-tracking app for hitting a 3 L daily goal (about 16 glas
 
 ## Download
 
-Open the [Releases](https://github.com/AzlanAhmed/sipminder/releases) page on your phone, download `app-debug.apk` from the latest release, and install it. Android will ask you to allow **Install unknown apps** — that is normal for a direct APK install.
+Open the [Releases](https://github.com/AzlanAhmed/sipminder/releases) page on your phone, download `SipMinder.apk` from the latest release, and install it. Android will ask you to allow **Install unknown apps** — that is normal for a direct APK install.
 
 A new APK is attached automatically on every push to `main`.
 
@@ -25,10 +25,10 @@ To build locally (needs Node 22.13+, JDK 17 and Android SDK 37):
 ```bash
 npm install
 npx expo prebuild --platform android
-cd android && ./gradlew assembleDebug
+cd android && ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a
 ```
 
-APK output: `android/app/build/outputs/apk/debug/app-debug.apk`
+APK output: `android/app/build/outputs/apk/release/app-release.apk`
 
 ## Configure
 
